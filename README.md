@@ -1,0 +1,13 @@
+# Ejercicio 3.2.6 - Factoría de Métodos de Envío Logístico
+## Contexto del Problema
+- Una plataforma de comercio electrónico calcula los costos de envío de los pedidos utilizando diferentes transportistas (como Correo Postal Tradicional, Envío Expreso Privado y Retiro en Sucursal), cada uno con sus propias reglas de tarificación y plazos de entrega.
+## Objetivo
+- Manejar la propagación y creación dinámica de servicios de cálculo logístico mediante un punto centralizado y polimórfico.
+### Requisitos funcionales:
+* Calcular tarifas de envío aplicando las reglas de peso, distancia y recargo particulares de cada transportista seleccionado.
+* Permitir que el sistema elija y construya el servicio de transporte adecuado basándose en los datos geográficos de la orden.
+### Restricciones técnicas:
+* Los servicios de transporte concretos deben implementar una interfaz común que devuelva el costo total y el tiempo estimado.
+* La factoría encargada de instanciar el método de envío debe validar que los datos de destino cumplan con los requisitos del transportista seleccionado.
+# Salida por Consola
+<img width="905" height="417" alt="image" src="https://github.com/user-attachments/assets/48a59f4f-f9eb-4278-87bd-079610af99da" />
